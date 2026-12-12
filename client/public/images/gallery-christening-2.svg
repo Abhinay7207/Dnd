@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 800" width="840" height="800">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf2" />
+      <stop offset="100%" stop-color="#f8efe6" />
+    </linearGradient>
+    <radialGradient id="archGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#ffa0b5" stop-opacity="0.58" />
+      <stop offset="60%" stop-color="#fde7a6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#fff4ef" stop-opacity="0" />
+    </radialGradient>
+    <filter id="neonBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="840" height="800" fill="url(#wall)" />
+  <rect y="624" width="840" height="176" fill="#efe1d4" />
+  <ellipse cx="420" cy="624" rx="352.8" ry="28" fill="rgba(91,58,52,0.06)" />
+  
+    <circle cx="420" cy="360" r="280" fill="url(#archGlow)" />
+    <path d="M220 650 L220 320 A200 200 0 0 1 620 320 L620 650 Z" fill="#ffffff" stroke="#fde7a6" stroke-width="10" />
+    <!-- Bunting -->
+    <path d="M120 150 Q420 220 720 150" stroke="#c8b0a8" stroke-width="3" fill="none" />
+    <polygon points="160,158 196,164 176,204" fill="#f6a6b8" />
+    <polygon points="240,172 276,177 256,217" fill="#fde7a6" />
+    <polygon points="320,182 356,185 338,225" fill="#d9c8ee" />
+    <polygon points="402,186 438,186 420,226" fill="#f9c9a8" />
+    <polygon points="484,185 520,182 502,225" fill="#f6a6b8" />
+    <polygon points="564,177 600,172 584,217" fill="#fde7a6" />
+    <polygon points="644,164 680,158 664,204" fill="#d9c8ee" />
+    <!-- Cake Plinths -->
+    <rect x="345" y="485" width="150" height="165" rx="20" fill="#fffdf8" stroke="#ede0d2" stroke-width="4" />
+    <rect x="380" y="425" width="80" height="60" rx="12" fill="#fff4ef" stroke="#f6a6b8" stroke-width="3" />
+    <circle cx="420" cy="414" r="10" fill="#fde7a6" />
+    
+    <g>
+      <circle cx="200" cy="450" r="40" fill="#fffdf7" />
+      <ellipse cx="188.8" cy="438" rx="9.6" ry="6.4" transform="rotate(-25 188.8 438)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="195" cy="370" r="48" fill="#fde7a6" />
+      <ellipse cx="181.56" cy="355.6" rx="11.52" ry="7.68" transform="rotate(-25 181.56 355.6)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="220" cy="290" r="48" fill="#f9c9a8" />
+      <ellipse cx="206.56" cy="275.6" rx="11.52" ry="7.68" transform="rotate(-25 206.56 275.6)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="585" cy="290" r="48" fill="#d9c8ee" />
+      <ellipse cx="571.56" cy="275.6" rx="11.52" ry="7.68" transform="rotate(-25 571.56 275.6)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="625" cy="370" r="50" fill="#fffdf7" />
+      <ellipse cx="611" cy="355" rx="12" ry="8" transform="rotate(-25 611 355)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="630" cy="455" r="42" fill="#fde7a6" />
+      <ellipse cx="618.24" cy="442.4" rx="10.08" ry="6.72" transform="rotate(-25 618.24 442.4)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+    
+</svg>

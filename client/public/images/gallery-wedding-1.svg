@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 840" width="840" height="840">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9f2fc" />
+      <stop offset="100%" stop-color="#f7e6ef" />
+    </linearGradient>
+    <radialGradient id="archGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#ffa0b5" stop-opacity="0.58" />
+      <stop offset="60%" stop-color="#fde7a6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#fff4ef" stop-opacity="0" />
+    </radialGradient>
+    <filter id="neonBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="840" height="840" fill="url(#wall)" />
+  <rect y="655.2" width="840" height="184.8" fill="#eedce9" />
+  <ellipse cx="420" cy="655.2" rx="352.8" ry="28" fill="rgba(91,58,52,0.06)" />
+  
+    <circle cx="420" cy="360" r="300" fill="url(#archGlow)" />
+    <path d="M210 690 L210 340 A210 210 0 0 1 630 340 L630 690 Z" fill="#fffbff" stroke="#d9c8ee" stroke-width="10" filter="url(#neonBlur)" />
+    <!-- Glowing Heart Neon -->
+    <path d="M420 420 C420 420 330 355 330 295 C330 262 356 238 386 238 C404 238 415 248 420 260 C425 248 436 238 454 238 C484 238 510 262 510 295 C510 355 420 420 420 420 Z" fill="none" stroke="#ffa0b5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlur)" />
+    
+      <circle cx="240" cy="290" r="12" fill="#fde7a6" opacity="0.35" />
+      <circle cx="240" cy="290" r="5" fill="#fff8dc" />
+    
+
+      <circle cx="285" cy="215" r="12" fill="#fde7a6" opacity="0.35" />
+      <circle cx="285" cy="215" r="5" fill="#fff8dc" />
+    
+
+      <circle cx="355" cy="175" r="12" fill="#fde7a6" opacity="0.35" />
+      <circle cx="355" cy="175" r="5" fill="#fff8dc" />
+    
+
+      <circle cx="485" cy="175" r="12" fill="#fde7a6" opacity="0.35" />
+      <circle cx="485" cy="175" r="5" fill="#fff8dc" />
+    
+
+      <circle cx="555" cy="215" r="12" fill="#fde7a6" opacity="0.35" />
+      <circle cx="555" cy="215" r="5" fill="#fff8dc" />
+    
+
+      <circle cx="600" cy="290" r="12" fill="#fde7a6" opacity="0.35" />
+      <circle cx="600" cy="290" r="5" fill="#fff8dc" />
+    
+    <!-- Champagne Table & Florals -->
+    <rect x="330" y="545" width="180" height="145" rx="22" fill="#ffffff" stroke="#e8d8e6" stroke-width="4" />
+    <circle cx="360" cy="542" r="24" fill="#f6a6b8" opacity="0.85" />
+    <circle cx="388" cy="534" r="20" fill="#fff7f9" />
+    <circle cx="462" cy="538" r="22" fill="#d9c8ee" opacity="0.85" />
+    
+    <g>
+      <circle cx="185" cy="510" r="40" fill="#d9c8ee" />
+      <ellipse cx="173.8" cy="498" rx="9.6" ry="6.4" transform="rotate(-25 173.8 498)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="175" cy="430" r="48" fill="#f6a6b8" />
+      <ellipse cx="161.56" cy="415.6" rx="11.52" ry="7.68" transform="rotate(-25 161.56 415.6)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="195" cy="345" r="52" fill="#fff9fb" />
+      <ellipse cx="180.44" cy="329.4" rx="12.48" ry="8.32" transform="rotate(-25 180.44 329.4)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="235" cy="265" r="46" fill="#d9c8ee" />
+      <ellipse cx="222.12" cy="251.2" rx="11.04" ry="7.36" transform="rotate(-25 222.12 251.2)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="295" cy="195" r="52" fill="#f6a6b8" />
+      <ellipse cx="280.44" cy="179.4" rx="12.48" ry="8.32" transform="rotate(-25 280.44 179.4)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="375" cy="155" r="44" fill="#fde7a6" />
+      <ellipse cx="362.68" cy="141.8" rx="10.559999999999999" ry="7.04" transform="rotate(-25 362.68 141.8)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="565" cy="235" r="48" fill="#d9c8ee" />
+      <ellipse cx="551.56" cy="220.6" rx="11.52" ry="7.68" transform="rotate(-25 551.56 220.6)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="620" cy="315" r="54" fill="#f6a6b8" />
+      <ellipse cx="604.88" cy="298.8" rx="12.959999999999999" ry="8.64" transform="rotate(-25 604.88 298.8)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="645" cy="405" r="46" fill="#fff9fb" />
+      <ellipse cx="632.12" cy="391.2" rx="11.04" ry="7.36" transform="rotate(-25 632.12 391.2)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="650" cy="495" r="38" fill="#d9c8ee" />
+      <ellipse cx="639.36" cy="483.6" rx="9.12" ry="6.08" transform="rotate(-25 639.36 483.6)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="255" cy="235" r="22" fill="#f9c9a8" />
+      <ellipse cx="248.84" cy="228.4" rx="5.279999999999999" ry="3.52" transform="rotate(-25 248.84 228.4)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+
+    <g>
+      <circle cx="595" cy="275" r="24" fill="#fde7a6" />
+      <ellipse cx="588.28" cy="267.8" rx="5.76" ry="3.84" transform="rotate(-25 588.28 267.8)" fill="rgba(255,255,255,0.65)" />
+    </g>
+  
+    
+</svg>

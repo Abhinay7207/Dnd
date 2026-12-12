@@ -1,0 +1,20 @@
+{
+  "name": "carls-dnd",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Carl's D&D - Event Decor & Party Styling Website + Private Owner Account",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "test": "node --test server/test/api.test.js",
+    "install:all": "npm install && npm --prefix client install"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "@vercel/blob": "^1.1.1",
+    "express": "^5.1.0",
+    "multer": "^2.0.0"
+  }
+}
